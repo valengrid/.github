@@ -10,6 +10,9 @@ ValenGrid is a founder-led engineering team based in Pakistan working with organ
 - **Company LinkedIn:** [ValenGrid](https://www.linkedin.com/company/valengrid)
 - **YouTube:** [@valengrid](https://www.youtube.com/@valengrid)
 
+## Public Reference Demos (Synthetic Data Only)
+- [**enrolment-idempotency-demo**](https://github.com/valengrid/enrolment-idempotency-demo) — Zero-dependency Python harness showing how to separate `event_id` from `booking_id` to stop duplicate welcome emails, double-counted instalments, and silent seat cancellation on refunds (`4/4` unit tests passing).
+
 ## Engineering Principles
 - **Client-owned from day one:** code, domains, DNS, hosting, and data stay under client admin control.
 - **Deterministic boundaries:** explicit validation, human review gates, idempotency checks for payments/webhooks, and documented rollback paths.
