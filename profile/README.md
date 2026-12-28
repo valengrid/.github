@@ -15,6 +15,8 @@ ValenGrid is a founder-led engineering team based in Pakistan working with organ
 - [**intake-triage-boundary-demo**](https://github.com/valengrid/intake-triage-boundary-demo) — Fail-closed deterministic pre-LLM intake routing gate demo with crisis escalation, sensitive-document isolation, Arabic/Urdu script routing, and documented rule limits (`7/7` tests passing).
 - [**multilingual-rtl-form-qa**](https://github.com/valengrid/multilingual-rtl-form-qa) — Zero-dependency HTML inspector separating real intake forms from search bars/rating widgets, verifying Arabic/Urdu `dir="rtl"` & `lang`, multi-year copyright ranges, and email regex hygiene (`6/6` tests passing).
 
+- [**synthetic-dedup-benchmark**](https://github.com/valengrid/synthetic-dedup-benchmark) — Zero-dependency synthetic entity-resolution & deduplication benchmark comparing exact, token-Jaccard, and postcode-blocked trigram matchers on precision, recall, F1, and runtime (`6/6` tests passing).
+
 ## Engineering Principles
 - **Client-owned from day one:** code, domains, DNS, hosting, and data stay under client admin control.
 - **Deterministic boundaries:** explicit validation, human review gates, idempotency checks for payments/webhooks, and documented rollback paths.
